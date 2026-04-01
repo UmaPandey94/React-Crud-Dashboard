@@ -1,0 +1,25 @@
+{
+  "student": [
+    {
+      "id": "1",
+      "name": "uma",
+      "email": "uma@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "umaaa",
+      "email": "umaa@gmail.com"
+    },
+    {
+      "id": 78,
+      "name": "njwdvf",
+      "email": "wdvkbiibq"
+    },
+    {
+      "id": 34,
+      "name": "rama",
+      "email": "ucvlj@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
